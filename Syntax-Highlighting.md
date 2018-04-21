@@ -1,5 +1,4 @@
-![Syntax highlighting with Monokai theme](/images/wiki/monokai.png)
-![Syntax highlighting with Dracula theme](/images/wiki/dracula.png)
+![Syntax higlighting with Monokai theme](https://github.com/UtkarshVerma/hugo-dream-plus/blob/master/images/wiki/monokai.png)
 
 **Dream Plus** implements Hugo's default [syntax highlighting](https://gohugo.io/content-management/syntax-highlighting/) method which is way better than client-side highlighting since the *highlighting is done during the building process*. Certain customizations have been made to the `code` block styles so that it complies with the overall appearance of the theme.
 ## Usage
@@ -22,5 +21,3 @@ There's a plethora of CSS available for Pygments, here are some of them to get y
 * https://github.com/richleland/pygments-css
 * https://github.com/jwarby/jekyll-pygments-themes
 * https://github.com/dracula/pygments
-
-> I use a slightly customized form of `Dracula` theme.
