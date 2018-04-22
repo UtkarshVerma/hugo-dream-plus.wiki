@@ -1,6 +1,6 @@
-![<center>Demo</center>](https://github.com/UtkarshVerma/hugo-dream-plus/blob/master/images/wiki/anchorJS.gif)
+![Demo](https://github.com/UtkarshVerma/hugo-dream-plus/blob/master/images/wiki/anchorJS.gif)
 
-[AnchorJS](https://www.bryanbraun.com/anchorjs/) has been implemented within Dream Plus for the convenient linking of headers in posts. This has been done to aid **pin-point referring of post-headings**. 
+[AnchorJS](https://www.bryanbraun.com/anchorjs/) has been implemented within Dream Plus for the convenient linking of headers in posts. This has been done to aid **pin-point referring to post-headings**. 
 
 ## Usage
 By default, **h1**, **h2** and **h3** HTML tags are anchored, but you can add your own selectors for anchoring as well. To do that, simply create an [external JS]() file in your Hugo site folder and write a JS function as shown below:
