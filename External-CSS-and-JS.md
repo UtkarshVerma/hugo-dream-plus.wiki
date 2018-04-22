@@ -1,4 +1,4 @@
-You can freely customize **Dream Plus** by using your own CSS and JS files externally. It's quite easy and convenient.
+You can freely and fully customize **Dream Plus** by using your own CSS and JS files externally. It's quite easy and convenient.
 
 ## Usage
 To use this feature, do the following:
@@ -10,3 +10,4 @@ customCSS = ["css/dracula.css"]
 customJS = ["js/twemoji.min.js"]
 ```
 That's it. After doing this, your externally provided files will be loaded within the `<HEAD>` tag.
+On a side note, the JS files will be loaded after `jQuery` and `Semantic UI` so their functions can be used in your external JS.
