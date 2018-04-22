@@ -1,4 +1,4 @@
-<center>![Demo](https://github.com/UtkarshVerma/hugo-dream-plus/blob/master/images/wiki/anchorJS.gif)</center>
+![<center>Demo</center>](https://github.com/UtkarshVerma/hugo-dream-plus/blob/master/images/wiki/anchorJS.gif)
 
 [AnchorJS](https://www.bryanbraun.com/anchorjs/) has been implemented within Dream Plus for the convenient linking of headers in posts. This has been done to aid **pin-point referring of post-headings**. 
 
