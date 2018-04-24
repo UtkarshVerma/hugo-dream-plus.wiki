@@ -9,5 +9,5 @@ To use this feature, do the following:
 customCSS = ["css/dracula.css"]
 customJS = ["js/twemoji.min.js"]
 ```
-That's it. After doing this, your externally provided files will be loaded within the `<HEAD>` tag.
+That's it. After doing this, your externally provided files will be loaded before the `</BODY>` tag.
 On a side note, the JS files will be loaded after `jQuery` and `Semantic UI` so their functions can be used in your external JS file.
