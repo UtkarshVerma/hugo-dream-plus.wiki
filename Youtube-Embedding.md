@@ -1,4 +1,4 @@
-![Demo](https://github.com/UtkarshVerma/hugo-dream-plus/blob/master/images/wiki/youtube.png)
+![Demo](https://github.com/UtkarshVerma/wiki-resources/blob/master/images/dream-plus/youtube.png)
 Dream Plus supports *easy YouTube video embedding* through the usage of Hugo [shortcodes](https://gohugo.io/content-management/shortcodes/). The embedding is simple, just enter your **YouTube video ID** within the shortcodes like this `{{< youtube wEwncJ5RnA0 >}}`.
 
 The above stated shortcode will be built by Hugo as:
