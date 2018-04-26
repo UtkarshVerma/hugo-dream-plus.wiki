@@ -1,6 +1,6 @@
 To avoid ending up with unrendered emojis in some devices, **Dream Plus** offers **twemoji** integration, which allows the rendering of unicode emojis as **SVGs**.
 
-# Usage
+## Usage
 This feature may be enabled through the `twitterEmoji` config variable by setting it to true. It is disabled by default.
 For inserting emojis in your text, simply use the good 'ol MarkDown syntax for emoji and they'll be rendered as twemoji when the website is loaded.
 
