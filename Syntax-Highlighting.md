@@ -13,7 +13,8 @@ html {
 ````
 Had the `css` tag not been there, Hugo would have skipped the block's highlighting.
 The syntax highlighting can also be further customized through other variables which have been documented [here](https://gohugo.io/content-management/syntax-highlighting/#configure-syntax-highlighter).
-Alternatively, you can also use [Hugo shortcodes](https://gohugo.io/content-management/syntax-highlighting/#highlight-shortcode) to get the same results.
+
+Alternatively, you can also use shortcodes to get the same results. Here is the link to the [Hugo documentation](https://gohugo.io/content-management/syntax-highlighting/#highlight-shortcode) for it.
 
 ## Custom External CSS
 You can style the highlighted code blocks through an external css as well. To do that, set `pygmentsUseClasses = true` in the `config.toml` file and place your CSS in the `static/css` directory, renamed as `highlight.css`, of your Hugo website folder.
