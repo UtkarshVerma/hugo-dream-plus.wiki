@@ -24,7 +24,7 @@ Currently, the following fields will be **twemojified**:
 * Cards;
 * Posts.
 
-# Custom Adjustments
+## Custom Adjustments
 You can also add more classes of your own by using an [external JS file](https://github.com/UtkarshVerma/hugo-dream-plus/wiki/External-CSS-and-JS) to declare and execute your twemoji function. It should be something of this sort:
 ```js
 (function () {
