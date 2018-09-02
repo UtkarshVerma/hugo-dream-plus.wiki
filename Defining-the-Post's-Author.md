@@ -1,6 +1,6 @@
 Sometimes a single website may host posts written by different authors. It is worth noticing that the hosting of the posts is just as important as mentioning their respective authors. Keeping this in mind, **Dream Plus** enables the user to *separately define a post's author* easily through it's frontmatter.
 
-The author of the post is described throught the [share card](https://github.com/UtkarshVerma/hugo-dream-plus/wiki/Share-Card) of concerned post.
+The author of the post is described through the share card of the concerned post. Therefore, to use this feature, **share card feature must be enabled**. Instructions for enabling it are covered in its wiki here: [Share Card](https://github.com/UtkarshVerma/hugo-dream-plus/wiki/Share-Card)
 
 ## Usage
 **Dream Plus** fetches the author's name from [`config.toml`](https://github.com/UtkarshVerma/hugo-dream-plus/blob/master/exampleSite/config.toml#L20) *by default* for all posts. This has been done considering the fact that it will be used majorly for personal blog purposes, where there's only one blogger.
