@@ -17,7 +17,12 @@ The syntax highlighting can also be further customized through other variables w
 Alternatively, you can also use shortcodes to get the same results. Here is the link to the [Hugo documentation](https://gohugo.io/content-management/syntax-highlighting/#highlight-shortcode) for it.
 
 ## Custom External CSS
-You can style the highlighted code blocks through an external css as well. To do that, set `pygmentsUseClasses = true` in the `config.toml` file and place your CSS in the `static/css` directory, renamed as `highlight.css`, of your Hugo website folder.
+You can style the highlighted code blocks through an external CSS as well. To do that, set `pygmentsUseClasses = true` in the `config.toml` file and place your CSS in the `static/css` directory, renamed as `highlight.css`, of your Hugo website folder. Alternatively, you can specify an external syntax highlight CSS file through `highlightCSS` in your `config` file.
+```toml
+[params]
+    highlightCSS = "/css/dracula.css"
+```
+
 There's a plethora of CSS available for Pygments, here are some of them to get you started:
 
 * https://github.com/richleland/pygments-css
