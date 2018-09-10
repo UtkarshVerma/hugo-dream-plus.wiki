@@ -15,5 +15,7 @@ To use this feature, do the following:
     customCSS = ["https://......."]
     customJS = ["https://........"]
 ```
+> Loading CSS/JS from GitHub as a raw file fails in some cases, to fix this use [RawGit](https://rawgit.com/) for hosting the file with proper content-type headers.
+
 That's it. After doing this, your externally provided files will be loaded before the `</BODY>` tag.
 On a side note, the JS files will be loaded after `jQuery` and `Semantic UI` so their functions can be used in your external JS file.
