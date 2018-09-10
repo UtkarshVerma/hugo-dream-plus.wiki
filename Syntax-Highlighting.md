@@ -22,7 +22,8 @@ You can style the highlighted code blocks through an external CSS as well. To do
 If you're someone who switches between highlighting styles frequently, then you can simply use the `[customCSS](https://github.com/UtkarshVerma/hugo-dream-plus/wiki/External-CSS-and-JS)` method of loading CSS and specifying the name of the style you want to load in the array. If you're loading CSS this way, then you'll have to ensure that no file is stored as `higlight.css` in `static/css/`.
 ```toml
 [params]
-    highlightCSS = "/css/dracula.css"
+    #Use style1 for syntax highlighting
+    customCSS = ["/path/to/style1.css"]
 ```
 
 There's a plethora of CSS available for Pygments, here are some of them to get you started:
