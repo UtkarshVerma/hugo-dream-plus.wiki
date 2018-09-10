@@ -17,8 +17,9 @@ The syntax highlighting can also be further customized through other variables w
 Alternatively, you can also use shortcodes to get the same results. Here is the link to the [Hugo documentation](https://gohugo.io/content-management/syntax-highlighting/#highlight-shortcode) for it.
 
 ## Custom External CSS
-You can style the highlighted code blocks through an external CSS as well. To do that, set `pygmentsUseClasses = true` in the `config.toml` file and place your CSS in the `static/css` directory, renamed as `highlight.css`, of your Hugo website folder. Alternatively, you can specify an external syntax highlight CSS file through `highlightCSS` variable in your `config` file.
-The absence of `highlightCSS` variable makes Dream Plus look up for `/static/css/highlight.css` instead.
+You can style the highlighted code blocks through an external CSS as well. To do that, set `pygmentsUseClasses = true` in the `config.toml` file and place your CSS in the `static/css` directory, renamed as `highlight.css`, of your Hugo website folder. 
+
+If you're someone who switches between highlighting styles frequently, then you can simply use the `[customCSS](https://github.com/UtkarshVerma/hugo-dream-plus/wiki/External-CSS-and-JS)` method of loading CSS and specifying the name of the style you want to load in the array. If you're loading CSS this way, then you'll have to ensure that no file is stored as `higlight.css` in `static/css/`.
 ```toml
 [params]
     highlightCSS = "/css/dracula.css"
