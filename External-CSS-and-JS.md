@@ -4,9 +4,9 @@ You can freely and fully customize **Dream Plus** by using your own CSS and JS f
 To use this feature, do the following:
 * Place your external CSS or JS within the `static/css` or `static/js` directory of your Hugo site folder respectively. If you're too lazy to do that, skip this step and simply load them from the internet.
 > They shouldn't necessarily be in the `js` or `css` folders since their paths will be specified in the next step. Ignore this if loading CSS/JS from the internet.
-* Specify where your external files are through the `customCSS` or `customJS` config variables(in `config.toml`). The paths should be absolutely defined. For example:
+* Specify where your external files are through the `customCSS` or `customJS` config variables(in `config.toml`) in `features` table under `params`. The paths should be absolutely defined. For example:
 ```toml
-[params]
+[params.features]
     #Loading off of `static` folder
     customCSS = ["/css/dracula.css"]
     customJS = ["/js/twemoji.min.js"]
