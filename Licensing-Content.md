@@ -1,5 +1,5 @@
 ![BY-NC-SA license in action](https://raw.githubusercontent.com/UtkarshVerma/wiki-resources/master/images/dream-plus/license.png)
-**Dream Plus** allows users to license their content under the [Creative Commons Licences](https://creativecommons.org/licenses/). The license appears below the posts as a footer as shown above.
+**Dream Plus** allows users to license their content under the [Creative Commons Licences](https://creativecommons.org/licenses/). The license appears below the posts as a footer or just below the [share card](https://github.com/UtkarshVerma/hugo-dream-plus/wiki/Share-Card) as shown above.
 
 ## Usage
 To use this feature for your content, all you're required to do is to state the license in your content's frontmatter.
