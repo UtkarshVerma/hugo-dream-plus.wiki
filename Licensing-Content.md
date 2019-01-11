@@ -1,4 +1,4 @@
-![BY-SA license in action](https://raw.githubusercontent.com/UtkarshVerma/wiki-resources/master/images/dream-plus/license.png)
+![BY-NC-SA license in action](https://raw.githubusercontent.com/UtkarshVerma/wiki-resources/master/images/dream-plus/license.png)
 **Dream Plus** allows users to license their content under the [Creative Commons Licences](https://creativecommons.org/licenses/). The license appears below the posts as a footer as shown above.
 
 ## Usage
