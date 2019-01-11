@@ -4,11 +4,13 @@
 ## Usage
 To enable share card, which is **disabled by default**, add the following to your `config.toml` file:
 ```toml
-[params]
+[params.author]
     author = "<your name>" 
     motto = "<short description>"    #Appears as author introduction
     avatar = "<your avatar>"
-    enableShareCard = true    #Enable share card
+
+[params.features]
+    shareCard = true    #Enable share card
 
 [social]
     twitter = "<your username>"    #Enable twitter profile redirect
